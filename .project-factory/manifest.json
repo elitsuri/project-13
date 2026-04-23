@@ -1,0 +1,18 @@
+{
+  "project_name": "\u05dc\u05d5\u05d7-\u05de\u05e1\u05d7\u05e8",
+  "generated_at": "2026-04-23T15:26:05.002851+00:00",
+  "quality_profile": "production",
+  "documentation_policy": {
+    "no_emoji": true,
+    "plain_markdown": true
+  },
+  "stack": [
+    "java"
+  ],
+  "file_count": 13,
+  "artifacts": {
+    "readme": "README.md",
+    "architecture_doc": "docs/ARCHITECTURE.md",
+    "operations_doc": "docs/OPERATIONS.md"
+  }
+}
